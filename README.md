@@ -3,7 +3,7 @@
 
 ## About Me
 
-I like working out and coding. I'm currently enrolled on a post graduate course on Applied AI Engineering. English: Upper-intermediate to advanced (B2/C1). Currently preparing for the IELTS exam, which I plan to take in the coming weeks, with a target score of 7.0.
+I like working out and coding. I'm currently enrolled on a post graduate course on Applied AI Engineering. English: Upper-intermediate to advanced (B2/C1). IELTS General Training certified with overall Band 8.
  
  ### Stack
  
